@@ -1,3 +1,6 @@
+[Views](https://komarev.com/ghpvc/?username=makkapakkane&color=E6CDC8&label=🐈‍⬛)
+
+
 <div align="center"> 
   
 
